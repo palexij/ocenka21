@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /policy.html
+
+Sitemap: https://ocenka21region.ru/sitemap.xml
