@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена — НЭПЦ</title>
+<meta name="robots" content="noindex, follow">
+<style>
+  /* Страница самодостаточна: без внешних файлов, поэтому работает
+     при любом адресе — в корне домена и в подпапке GitHub Pages. */
+  :root {
+    --navy: #0E2338; --gold: #A98048; --gold-l: #D3B685;
+    --text: #333B46; --muted: #6E7A89; --faint: #9AA5B2; --line: #DFE4EB;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #fff; color: var(--text);
+    font: 400 17px/1.7 var(--sans);
+    min-height: 100vh; display: flex; flex-direction: column;
+  }
+  .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  .head { border-bottom: 1px solid var(--line); }
+  .head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 76px; }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .brand__mark {
+    width: 42px; height: 42px; display: grid; place-items: center;
+    border: 1px solid var(--gold); color: var(--navy);
+    font: 400 19px/1 var(--serif);
+  }
+  .brand__name { font: 700 12px/1.1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--navy); }
+  .brand__sub { font: 400 9.5px/1.2 var(--sans); color: var(--muted); margin-top: 3px; }
+  .back { font-size: 14px; color: var(--navy); border-bottom: 1px solid var(--line); padding-bottom: 2px; text-decoration: none; }
+  .back:hover { border-color: var(--gold); }
+
+  main { flex: 1; }
+  .e404 { max-width: 720px; padding-top: 96px; padding-bottom: 96px; }
+  .eyebrow {
+    display: block; position: relative; padding-top: 18px; margin-bottom: 20px;
+    font: 700 12px/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold);
+  }
+  .eyebrow::before { content: ""; position: absolute; top: 0; left: 0; width: 38px; height: 2px; background: var(--gold); }
+  h1 {
+    margin: 0 0 18px; font: 400 clamp(30px, 4vw, 46px)/1.1 var(--serif);
+    color: var(--navy); letter-spacing: .01em;
+  }
+  .lead { font-size: 17px; line-height: 1.65; color: var(--muted); max-width: 46ch; margin: 0 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    height: 50px; padding: 0 28px; border-radius: 4px; border: 1px solid transparent;
+    font: 600 15px/1 var(--sans); text-decoration: none;
+  }
+  .btn--gold { background: var(--gold); color: #fff; }
+  .btn--gold:hover { background: #8E6A38; }
+  .btn--ghost { border-color: var(--line); color: var(--navy); }
+  .btn--ghost:hover { border-color: var(--navy); }
+  .hint { font-size: 13.5px; line-height: 1.6; color: var(--faint); }
+  .hint a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--gold-l); }
+
+  footer { background: var(--navy); color: rgba(255,255,255,.72); font-size: 13.5px; padding: 34px 0; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
+  footer p { margin: 0; }
+  footer .strong { color: #fff; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">Н</span>
+      <span>
+        <span class="brand__name">Независимый</span>
+        <span class="brand__sub">экспертно-правовой центр</span>
+      </span>
+    </div>
+    <a class="back" href="./">На главную</a>
+  </div>
+</header>
+
+<main class="wrap e404">
+  <span class="eyebrow">Ошибка 404</span>
+  <h1>Страница не найдена</h1>
+  <p class="lead">Возможно, адрес изменился или в ссылке опечатка. Позвоните — подскажем, какой документ нужен и что для этого требуется.</p>
+  <div class="actions">
+    <a class="btn btn--gold" href="./">На главную</a>
+    <a class="btn btn--ghost" href="tel:+79278540525">+7 (927) 854-05-25</a>
+  </div>
+  <p class="hint">Чувашская Республика, г. Чебоксары, переулок Ягодный, д. 4, офис 16<br>
+    <a href="mailto:ocenka21region@mail.ru">ocenka21region@mail.ru</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="strong">ООО «Независимый экспертно-правовой центр»</p>
+    <p>ИНН 2130162662 · ОГРН 1152130014255</p>
+  </div>
+</footer>
+
+</body>
+</html>
